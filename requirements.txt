@@ -1,0 +1,4 @@
+python-telegram-bot[all]==22.8
+requests==2.32.3
+python-dotenv==1.0.1
+Pillow==12.3.0
